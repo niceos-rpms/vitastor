@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://vitastor.io/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "VNPL-1.1"
+          }
+        }
+      ],
+      "name": "vitastor",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "vitastor"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "29fe354cbf1d7778a2e63b426ab6ebcf71cbd2a98f5303b153fff666763b4f1b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f50100588d18f5f61bb957796f7a6f9edd136c35f4895cf87aa73197ee970ad8"
+        }
+      ],
+      "purl": "pkg:rpm/vitastor@3.0.1-1",
+      "type": "library",
+      "version": "3.0.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "def3094115742c05e23e1f288099d8e69e4cca742429734d90f4cba7ae83dd1f"
+        }
+      ],
+      "name": "vitastor-3.0.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "vitastor-3.0.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "vitastor-3.0.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1b8d9786cf640520cd6fbc1b36fc3d804c7cf242d061aefcac024a30e43a9868"
+        }
+      ],
+      "name": "cpp-btree.tar",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "cpp-btree.tar"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cpp-btree.tar"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f7af0920ec13217cd29dd8770ae4485556b40ea474ce9b6b340c528d4723a361"
+        }
+      ],
+      "name": "json11.tar",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "json11.tar"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "json11.tar"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "37a04276eb8f1e3ba37014181d820bfa8db241a41e12071264b5a271575bcf89"
+        }
+      ],
+      "name": "vitastor.users.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "100"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "vitastor.users.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "vitastor.users.conf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "21b30c783c355997d9746b5e13aac5149ea52c806624619ab3a17d5e0814632f"
+        }
+      ],
+      "name": "VitastorPlugin.pm",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "101"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "VitastorPlugin.pm"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "VitastorPlugin.pm"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://vitastor.io/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "VNPL-1.1"
+          }
+        }
+      ],
+      "name": "vitastor",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "vitastor"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "29fe354cbf1d7778a2e63b426ab6ebcf71cbd2a98f5303b153fff666763b4f1b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f50100588d18f5f61bb957796f7a6f9edd136c35f4895cf87aa73197ee970ad8"
+        }
+      ],
+      "purl": "pkg:rpm/vitastor@3.0.1-1",
+      "type": "library",
+      "version": "3.0.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

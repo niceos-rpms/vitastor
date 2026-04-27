@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 5,
+    "total": 5
+  },
+  "items": [
+    {
+      "dst_name": "vitastor-3.0.1.tar.gz",
+      "gost12": "6716b9ecc6e235a28f184d236585b6afdf27f0ea9cd7ef1ab03647fb619fca1f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "vitastor-3.0.1.tar.gz",
+      "remote_url": null,
+      "sha256": "def3094115742c05e23e1f288099d8e69e4cca742429734d90f4cba7ae83dd1f",
+      "size": 1132654,
+      "token": "vitastor-3.0.1.tar.gz",
+      "wanted": "vitastor-3.0.1.tar.gz"
+    },
+    {
+      "dst_name": "cpp-btree.tar",
+      "gost12": "4d47d6bbea8af2dc180addba21be7ac1af3a8a595b01eb64d9f44193b0af36a0",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "cpp-btree.tar",
+      "remote_url": null,
+      "sha256": "1b8d9786cf640520cd6fbc1b36fc3d804c7cf242d061aefcac024a30e43a9868",
+      "size": 215040,
+      "token": "cpp-btree.tar",
+      "wanted": "cpp-btree.tar"
+    },
+    {
+      "dst_name": "json11.tar",
+      "gost12": "20a8195cb303c6d8603727ee0fe43dcef9faabceb84384b63f86ee366f2259dc",
+      "index": 3,
+      "kind": "Source",
+      "pool_path": "json11.tar",
+      "remote_url": null,
+      "sha256": "f7af0920ec13217cd29dd8770ae4485556b40ea474ce9b6b340c528d4723a361",
+      "size": 71680,
+      "token": "json11.tar",
+      "wanted": "json11.tar"
+    },
+    {
+      "dst_name": "vitastor.users.conf",
+      "gost12": "48b819020b5c4e783f209423b0f4256ce008694fa8c401228e258f4affed8070",
+      "index": 100,
+      "kind": "Source",
+      "pool_path": "vitastor.users.conf",
+      "remote_url": null,
+      "sha256": "37a04276eb8f1e3ba37014181d820bfa8db241a41e12071264b5a271575bcf89",
+      "size": 86,
+      "token": "vitastor.users.conf",
+      "wanted": "vitastor.users.conf"
+    },
+    {
+      "dst_name": "VitastorPlugin.pm",
+      "gost12": "6a5032fd884d1190f10209ea6844efdfaceb578d1cc4946b6f8792d29c5aa7a6",
+      "index": 101,
+      "kind": "Source",
+      "pool_path": "VitastorPlugin.pm",
+      "remote_url": null,
+      "sha256": "21b30c783c355997d9746b5e13aac5149ea52c806624619ab3a17d5e0814632f",
+      "size": 181,
+      "token": "VitastorPlugin.pm",
+      "wanted": "VitastorPlugin.pm"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "vitastor",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.0.1-1",
+    "name": "vitastor",
+    "release": "1",
+    "version": "3.0.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "vitastor.spec",
+    "gost12": "220cd6727843256f2188c8e4560deb2355af0225a553166fd338cc41b7e0e296",
+    "preprocessed_sha256": "e34f11e26eabd8646f9c2b75a49e58264f52630665a08d5321ff21219c99de76",
+    "sha256": "29fe354cbf1d7778a2e63b426ab6ebcf71cbd2a98f5303b153fff666763b4f1b"
+  }
+}

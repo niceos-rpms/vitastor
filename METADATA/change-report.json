@@ -1,0 +1,69 @@
+{
+  "actions": [
+    "metadata_written"
+  ],
+  "diff": {
+    "package": "vitastor",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.0.1-1",
+        "old": "3.0.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "vitastor",
+        "old": "vitastor"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.0.1",
+        "old": "3.0.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 5,
+      "old_total": 5,
+      "removed": [],
+      "unchanged": [
+        "VitastorPlugin.pm",
+        "cpp-btree.tar",
+        "json11.tar",
+        "vitastor-3.0.1.tar.gz",
+        "vitastor.users.conf"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "29fe354cbf1d7778a2e63b426ab6ebcf71cbd2a98f5303b153fff666763b4f1b",
+      "exists_in_core": true,
+      "new_sha256": "29fe354cbf1d7778a2e63b426ab6ebcf71cbd2a98f5303b153fff666763b4f1b",
+      "old_lock_sha256": "29fe354cbf1d7778a2e63b426ab6ebcf71cbd2a98f5303b153fff666763b4f1b"
+    },
+    "spec_file": "vitastor.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "vitastor",
+  "run_id": "20260427T174617Z"
+}
